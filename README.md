@@ -23,8 +23,8 @@ Automatic deforestation alerts from a time series of **Sentinel-1 dual-polarimet
    read C2 → speckle filter → H/A/α and other dual-pol features
         │
         ▼
-4. Time-series stack & baseline
-   co-registered feature stack, stable-forest reference
+4. Master-slave stack
+   co-registered feature stack
         │
         ▼
 5. Change detection
@@ -32,7 +32,7 @@ Automatic deforestation alerts from a time series of **Sentinel-1 dual-polarimet
         │
         ▼
 6. Alert generation
-   threshold → forest mask → noise removal → temporal confirmation
+   thresholding → forest mask → noise removal
         │
         ▼
 7. Validation & output
