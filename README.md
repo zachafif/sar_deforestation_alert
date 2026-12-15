@@ -10,10 +10,10 @@ Automatic deforestation alerts from a time series of **Sentinel-1 dual-polarimet
 
 ```
 1. Data acquisition
-   Sentinel-1 IW SLC (VV+VH), same orbit and relative orbit number
+   Sentinel-1 IW SLC (VV+VH)
         │
         ▼
-2. Pre-processing (SNAP)
+2. Pre-processing (snappy)
    split → orbit file → calibration → coregistration → deburst
    → C2 covariance matrix → multilook → terrain correction
    → export NetCDF-BEAM
